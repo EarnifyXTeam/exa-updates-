@@ -1,3 +1,5 @@
+<p align="center"><img src="https://github.com/EarnifyXTeam/exa-updates-/raw/main/media/exa-hero.png" width="100%" alt="EXA — Bolo. EXA kar dega." /></p>
+
 <div align="center">
 
 <h1>EXA</h1>
