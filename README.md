@@ -47,6 +47,10 @@ Control your Windows PC by voice in **Hindi, Urdu, or English**.
 
 Select your mic under **Voice → Audio input**. Click **Test microphone** to verify it locally on your device.
 
+<div align="center">
+  <img src="https://github.com/EarnifyXTeam/exa-updates-/raw/main/media/hey-exa.png" width="820" alt="EXA Voice settings — Hey EXA" />
+</div>
+
 ## API keys
 
 | Option | Access | Get started |
