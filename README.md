@@ -11,6 +11,11 @@ Control your Windows PC by voice in **Hindi, Urdu, or English**.
 [![Windows](https://img.shields.io/badge/OS-Windows%2010%2F11%20x64-0e7490?style=flat-square)](#download)
 [![Languages](https://img.shields.io/badge/Languages-Hindi%20%7C%20Urdu%20%7C%20English-19786c?style=flat-square)](#what-you-can-do)
 
+<br /><br />
+<img src="https://github.com/AryaBandhu/jiwa/raw/main/media/jiwa-demo.gif" width="840" alt="EXA desktop demo" />
+
+<sub>Real desktop voice actions · Hindi, Urdu &amp; English</sub>
+
 </div>
 
 ## Download
